@@ -2,6 +2,7 @@ import type { SiteConfig } from "@/lib/types";
 
 export const site: SiteConfig = {
   name: "The Culinary Butress",
+  shortName: "Culinary Butress",
   tagline: "Customized healthy, flavourful meals and in home meal prep in the Toronto area.",
   category: "Private chef and meal prep",
   schemaType: "FoodEstablishment",
@@ -96,7 +97,7 @@ export const site: SiteConfig = {
     label: "How to enquire",
     title: "Enquire about meals",
     intro: "Message for details, as listed in the bio. A November post also invited DMs for holiday catering. Serving the Toronto area.",
-    headerCtaLabel: "Message on Instagram",
+    headerCtaLabel: "Message",
     dmMessage: "Hi The Culinary Butress! I would like to enquire about meal prep or catering.\nDate or weekly start:\nHousehold size:\nAny dietary notes:",
     links: [
       { label: "Message on Instagram", href: "https://ig.me/m/theculinarybutress" },
